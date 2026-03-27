@@ -5,7 +5,7 @@ import random
 from telegram import Update, ReplyKeyboardMarkup
 from telegram.ext import ApplicationBuilder, CommandHandler, MessageHandler, filters, ContextTypes
 
-TOKEN = "8601754547:AAEZF3PuXvz3-7io_mSLwfBq-cm6tbmc7MA"
+TOKEN = ""
 def загрузить_текст(file_name):
     with open(file_name, "r", encoding="utf-8") as file:
         return file.readlines()
